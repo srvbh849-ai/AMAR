@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AMAR — Fashion for Everyone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="logo"><span>▲</span> AMAR<small>FASHION FOR EVERYONE</small></div>
+  <div class="search"><select id="cat"><option>All Categories</option><option>Men</option><option>Women</option><option>T-Shirts</option><option>Jeans</option></select><input id="search" placeholder="Search for products, brands and more"><button onclick="searchProducts()">⌕</button></div>
+  <div class="head-actions"><span>♡ Wishlist</span><button class="cart-btn" onclick="show('cart')">🛒 Cart <b id="cartCount">0</b></button><span>👤 Account</span></div>
+</header>
+<nav><button>☰ All Categories</button><a onclick="show('home')">Home</a><a>Shop</a><a>Flash Sale</a><a>Brands</a><a>New Arrivals</a><a>Top Sellers</a><button class="sell" onclick="show('seller')">Sell on AMAR</button></nav>
+
+<main id="app"></main>
+
+<footer>
+  <div><div class="logo">▲ AMAR<small>FASHION FOR EVERYONE</small></div><p>Bangladesh's premium multi-vendor fashion marketplace.</p></div>
+  <div><h4>Customer Care</h4><p>Help Center</p><p>How to Buy</p><p>Returns & Refunds</p><p>Track Your Order</p></div>
+  <div><h4>My Account</h4><p>My Profile</p><p>Orders</p><p>Wishlist</p><p>Addresses</p></div>
+  <div><h4>Payments</h4><p>bKash • Nagad • Visa</p><p>Cash on Delivery</p></div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
